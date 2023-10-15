@@ -17,13 +17,6 @@ This project mandates the deployment of the application on Microsoft Azure, foll
 The project has a firm deadline of October 15, 2023, at 11:59 pm, imposing time limitations on all development phases, such as deployment, testing, and documentation. An extension is possible if access to Azure services for students is delayed.
 
 
-### Preferred Programming Languages and Frameworks
-
-* Python, specifically the Flask framework, for backend development to manage API requests and business logic.
-* Vue.js for the frontend, with a focus on user interface and experience.
-* PostgreSQL as the relational database management system for persistent data storage.
-
-
 ### Compulsory Development Tools
 
 * Vue CLI for frontend development, which provides a development server and build tools.
@@ -31,6 +24,13 @@ The project has a firm deadline of October 15, 2023, at 11:59 pm, imposing time 
 * GitHub Actions for automating testing and deployment.
 * Flask as the web framework for creating the backend API.
 * Azure for hosting the application and database.
+
+
+### Preferred Programming Languages and Frameworks
+
+* Python, specifically the Flask framework, for backend development to manage API requests and business logic.
+* Vue.js for the frontend, with a focus on user interface and experience.
+* PostgreSQL as the relational database management system for persistent data storage.
 
 
 ### Security Considerations
@@ -41,3 +41,13 @@ Currently, there are no specific policies or regulations to adhere to, but the d
 
 While specific risks have not been identified, there is a general concern about exceeding resource limits within the Azure service tier, potentially leading to extra costs or reduced application performance.
 
+
+# 3.0 General System Description
+
+## System
+
+
+## System Architecture design
+
+
+## Release strategy & environments design
