@@ -1,1 +1,0 @@
-# 3.0 General System Description
